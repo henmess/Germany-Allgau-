@@ -113,6 +113,10 @@
         {
           "d": "2026-12-01",
           "p": 25370
+        },
+        {
+          "d": "2026-12-04",
+          "p": 25438
         }
       ],
       "name": "✈️ טיסות אל על LY353 / LY354",
@@ -284,13 +288,17 @@
         {
           "d": "2026-12-01",
           "p": 1517
+        },
+        {
+          "d": "2026-12-04",
+          "p": 1595
         }
       ],
       "name": "🏔️ מלון Rheinischer Hof בגרמיש (2 לילות)",
       "paid": 1355,
       "exact": true,
       "link": "http://www.rheinischerhof-garmisch.de/",
-      "fare": "חדר משפחתי (2 מבוגרים + 2 ילדים) · ביטול חינם · בלי ארוחת בוקר"
+      "room": "Jumbo Family Room in Haus Windrose"
     },
     "atomis": {
       "history": [
@@ -355,5 +363,5 @@
       "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     }
   },
-  "checked": "2026-12-01T23:50:24.821Z"
+  "checked": "2026-12-04T05:55:50.886Z"
 }
