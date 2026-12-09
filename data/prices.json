@@ -125,6 +125,10 @@
         {
           "d": "2026-12-07",
           "p": 28545
+        },
+        {
+          "d": "2026-12-09",
+          "p": 28261
         }
       ],
       "name": "✈️ טיסות אל על LY353 / LY354",
@@ -304,14 +308,17 @@
         {
           "d": "2026-12-05",
           "p": 1532
+        },
+        {
+          "d": "2026-12-09",
+          "p": 1531
         }
       ],
       "name": "🏔️ מלון Rheinischer Hof בגרמיש (2 לילות)",
       "paid": 1355,
       "exact": true,
       "link": "http://www.rheinischerhof-garmisch.de/",
-      "fare": "חדר משפחתי (2 מבוגרים + 2 ילדים) · ביטול חינם · בלי ארוחת בוקר",
-      "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
+      "fare": "חדר משפחתי (2 מבוגרים + 2 ילדים) · ביטול חינם · בלי ארוחת בוקר"
     },
     "atomis": {
       "history": [
@@ -376,5 +383,5 @@
       "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     }
   },
-  "checked": "2026-12-07T16:57:27.025Z"
+  "checked": "2026-12-09T18:56:34.699Z"
 }
