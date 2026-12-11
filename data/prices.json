@@ -129,6 +129,10 @@
         {
           "d": "2026-12-09",
           "p": 28261
+        },
+        {
+          "d": "2026-12-11",
+          "p": 28686
         }
       ],
       "name": "✈️ טיסות אל על LY353 / LY354",
@@ -186,14 +190,17 @@
         {
           "d": "2026-11-25",
           "p": 3898
+        },
+        {
+          "d": "2026-12-11",
+          "p": 4612
         }
       ],
       "name": "🌲 סנטר פארקס אלגוי (3 לילות)",
       "paid": 2520,
       "exact": true,
       "link": "https://www.centerparcs.de/de-de/deutschland/fp_AG_ferienpark-park-allgaeu",
-      "room": "Premium Cottage (6 adults)",
-      "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
+      "room": "Premium Cottage (8 Adults)"
     },
     "garmisch": {
       "history": [
@@ -312,6 +319,10 @@
         {
           "d": "2026-12-09",
           "p": 1531
+        },
+        {
+          "d": "2026-12-11",
+          "p": 1541
         }
       ],
       "name": "🏔️ מלון Rheinischer Hof בגרמיש (2 לילות)",
@@ -383,5 +394,5 @@
       "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     }
   },
-  "checked": "2026-12-09T18:56:34.699Z"
+  "checked": "2026-12-11T21:56:29.354Z"
 }
