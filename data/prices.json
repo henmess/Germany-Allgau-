@@ -137,6 +137,10 @@
         {
           "d": "2026-12-13",
           "p": 28681
+        },
+        {
+          "d": "2026-12-16",
+          "p": 29213
         }
       ],
       "name": "✈️ טיסות אל על LY353 / LY354",
@@ -208,7 +212,8 @@
       "paid": 2520,
       "exact": true,
       "link": "https://www.centerparcs.de/de-de/deutschland/fp_AG_ferienpark-park-allgaeu",
-      "room": "Premium Cottage (8 Adults)"
+      "room": "Premium Cottage (8 Adults)",
+      "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     },
     "garmisch": {
       "history": [
@@ -335,13 +340,17 @@
         {
           "d": "2026-12-13",
           "p": 1541
+        },
+        {
+          "d": "2026-12-16",
+          "p": 1649
         }
       ],
       "name": "🏔️ מלון Rheinischer Hof בגרמיש (2 לילות)",
       "paid": 1355,
       "exact": true,
       "link": "http://www.rheinischerhof-garmisch.de/",
-      "fare": "חדר משפחתי (2 מבוגרים + 2 ילדים) · ביטול חינם · בלי ארוחת בוקר"
+      "room": "Jumbo Family Room in Haus Windrose"
     },
     "atomis": {
       "history": [
@@ -406,5 +415,5 @@
       "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     }
   },
-  "checked": "2026-12-13T19:54:37.382Z"
+  "checked": "2026-12-16T01:08:04.630Z"
 }
