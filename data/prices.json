@@ -141,14 +141,17 @@
         {
           "d": "2026-12-16",
           "p": 29213
+        },
+        {
+          "d": "2026-12-19",
+          "p": 28658
         }
       ],
       "name": "✈️ טיסות אל על LY353 / LY354",
       "paid": 8760,
       "exact": true,
       "link": "https://www.google.com/travel/flights?hl=en&gl=il&curr=ILS&tfs=CBwQAhoiEgoyMDI3LTA0LTIzMgJMWWoHCAESA1RMVnIHCAESA01VQxoiEgoyMDI3LTA0LTI5MgJMWWoHCAESA01VQ3IHCAESA1RMVkABQAFAAkACQAJIAXABmAEB&tfu=EgIIAQ",
-      "fare": "המחיר באתר אל על לתעריף לייט לכל 5 הנוסעים (אנחנו קנינו 2 קלאסיק + 3 לייט)",
-      "error": "no LY flight price in results"
+      "fare": "המחיר באתר אל על לתעריף לייט לכל 5 הנוסעים (אנחנו קנינו 2 קלאסיק + 3 לייט)"
     },
     "centerparcs": {
       "history": [
@@ -211,13 +214,17 @@
         {
           "d": "2026-12-17",
           "p": 3813
+        },
+        {
+          "d": "2026-12-19",
+          "p": 4563
         }
       ],
       "name": "🌲 סנטר פארקס אלגוי (3 לילות)",
       "paid": 2520,
       "exact": true,
       "link": "https://www.centerparcs.de/de-de/deutschland/fp_AG_ferienpark-park-allgaeu",
-      "room": "Premium Cottage (6 adults)"
+      "room": "Premium Cottage (8 Adults)"
     },
     "garmisch": {
       "history": [
@@ -352,13 +359,17 @@
         {
           "d": "2026-12-17",
           "p": 1546
+        },
+        {
+          "d": "2026-12-19",
+          "p": 1605
         }
       ],
       "name": "🏔️ מלון Rheinischer Hof בגרמיש (2 לילות)",
       "paid": 1355,
       "exact": true,
       "link": "http://www.rheinischerhof-garmisch.de/",
-      "fare": "חדר משפחתי (2 מבוגרים + 2 ילדים) · ביטול חינם · בלי ארוחת בוקר"
+      "room": "Jumbo Family Room in Haus Windrose"
     },
     "atomis": {
       "history": [
@@ -423,5 +434,5 @@
       "error": "no price on Google (Booking fallback needs RAPIDAPI_KEY)"
     }
   },
-  "checked": "2026-12-17T11:39:35.428Z"
+  "checked": "2026-12-19T10:44:41.433Z"
 }
